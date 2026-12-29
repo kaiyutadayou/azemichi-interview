@@ -119,3 +119,4 @@ h3{font-size:1.1rem}
 .photo{margin:56px 0 0}
 .photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;filter:saturate(.82) contrast(1.02)}
 .brand-mark{object-fit:cover;border:1px solid var(--line)}
+.brand-mark{border-radius:50%;background:#fff}
