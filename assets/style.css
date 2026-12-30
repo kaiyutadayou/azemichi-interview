@@ -211,3 +211,10 @@ html,body{overflow-x:clip}
 .article-meta .tag{border:1px solid rgba(154,126,59,.65);border-radius:999px;padding:1px 9px;color:#D9B45B}
 .article-card h3{color:#F2EBCB}
 @media (max-width:620px){.article-card{padding:12px;gap:12px;border-radius:12px}.article-thumb{flex-basis:36%;width:36%;min-height:84px}}
+
+/* card fix: no weird breaks, landscape thumbnail */
+.article-card{align-items:center}
+.article-thumb{aspect-ratio:16/9;align-self:center;min-height:0;height:auto;object-fit:cover}
+.article-meta{white-space:nowrap}
+.article-meta .tag{white-space:nowrap}
+@media (max-width:620px){.article-meta{font-size:.6rem;letter-spacing:.04em;gap:8px}.article-meta .tag{padding:1px 7px}}
