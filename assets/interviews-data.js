@@ -9,7 +9,8 @@
 //   date: "2027-01-01",
 //   category: "one-year", // one-year / quit / hobby / scattered
 //   categoryLabel: "1年遅れ",
-//   summary: "記事の短い紹介文"
+//   image: "assets/articles/kai-yuta-terraces.jpg",
+    summary: "記事の短い紹介文"
 // }
 window.AZEMICHI_INTERVIEWS = [
   {
@@ -18,6 +19,7 @@ window.AZEMICHI_INTERVIEWS = [
     date: "2026-12-30",
     category: "scattered",
     categoryLabel: "遠回りの、その後",
+    image: "assets/articles/kai-yuta-terraces.jpg",
     summary: "中学のほとんどの3年間を入院で過ごした甲斐優太が、無駄だと思っていた時間と今の運用について話します。"
   }
 ];

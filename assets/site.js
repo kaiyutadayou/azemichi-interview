@@ -20,6 +20,7 @@
   function card(article) {
     return (
       '<a class="article-card" href="' + escapeHtml(article.href || "#") + '">' +
+        (article.image ? '<img class="article-thumb" src="' + escapeHtml(article.image) + '" alt="" loading="lazy">' : '') +
         '<div class="article-meta">' +
           (article.categoryLabel ? '<span class="tag">' + escapeHtml(article.categoryLabel) + "</span>" : "") +
           (article.date ? "<span>" + escapeHtml(formatDate(article.date)) + "</span>" : "") +
