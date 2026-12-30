@@ -11,4 +11,13 @@
 //   categoryLabel: "1年遅れ",
 //   summary: "記事の短い紹介文"
 // }
-window.AZEMICHI_INTERVIEWS = [];
+window.AZEMICHI_INTERVIEWS = [
+  {
+    title: "甲斐優太：入院3年で見つけた「無駄」の使い道　宮崎で道草ラボを続ける著者の現在地",
+    href: "articles/kai-yuta.html",
+    date: "2026-12-30",
+    category: "scattered",
+    categoryLabel: "遠回りの、その後",
+    summary: "中学のほとんどの3年間を入院で過ごした甲斐優太が、無駄だと思っていた時間と今の運用について話します。"
+  }
+];
