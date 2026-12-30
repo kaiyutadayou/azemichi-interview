@@ -21,13 +21,13 @@
     return (
       '<a class="article-card" href="' + escapeHtml(article.href || "#") + '">' +
         (article.image ? '<img class="article-thumb" src="' + escapeHtml(article.image) + '" alt="" loading="lazy">' : '') +
-        '<div class="article-meta">' +
+        '<div class="article-card-text"><div class="article-meta">' +
           (article.categoryLabel ? '<span class="tag">' + escapeHtml(article.categoryLabel) + "</span>" : "") +
           (article.date ? "<span>" + escapeHtml(formatDate(article.date)) + "</span>" : "") +
         "</div>" +
         "<h3>" + escapeHtml(article.title) + "</h3>" +
         (article.summary ? "<p>" + escapeHtml(article.summary) + "</p>" : "") +
-      "</a>"
+        "</div></a>"
     );
   }
 
