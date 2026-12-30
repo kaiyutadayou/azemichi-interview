@@ -49,6 +49,12 @@
     .article-photo img{display:block;width:100%;height:auto;border:1px solid rgba(154,126,59,.5)}
     .article-photo figcaption{margin-top:12px;text-align:center;font-size:.82rem;color:var(--pale-dim)}
     .article-photo--portrait img{width:min(420px,100%);margin-inline:auto}
+    .article-nav-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:56px 0 8px}
+    .mini-card{display:flex;flex-direction:column;gap:6px;border:1px solid rgba(154,126,59,.45);border-radius:10px;padding:10px;text-decoration:none;background:rgba(210,207,154,.05)}
+    .mini-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+    .mini-card__label{font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.14em;color:#D9B45B}
+    .mini-card__title{font-size:.8rem;line-height:1.55;color:#FBFAF2;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .mini-card--empty{justify-content:center;align-items:flex-start;color:var(--pale-dim)}
     .byline{margin:56px 0 0;text-align:right;font-family:var(--sans);font-size:.85rem;letter-spacing:.14em;color:var(--pale-dim)}
   </style>
 </head>
@@ -187,6 +193,21 @@
             <p>あぜ道インタビューで聞き手を務めている。定時制高校を卒業し、現在は大学の教育学部で学んでいる。宮崎を拠点に道草ラボを続け、著書『僕は本気で砂場を泳いだ。』を出しながら、学校などで講話を行っている。</p>
           </aside>
           <p class="byline">文＝甲斐優太</p>
+          <section class="azemichi-shelf" aria-label="この記事と一緒に置くもの" style="margin-top:64px">
+            <div class="azemichi-shelf__head"><div><span class="eyebrow">この記事と一緒に置くもの</span><h2>痕跡として置く本。</h2></div><span class="azemichi-pr">PR</span></div>
+            <div class="azemichi-shelf__grid">
+              <article class="azemichi-card"><a class="azemichi-card__cover" href="https://www.amazon.co.jp/dp/B0GP1TKQYM?tag=kaiyuutakun-22" target="_blank" rel="sponsored noopener"><img src="https://m.media-amazon.com/images/I/31d+kuDMzzL._SL500_.jpg" alt="僕は本気で砂場を泳いだ。の表紙" loading="lazy"></a><div class="azemichi-card__body"><h3>僕は本気で砂場を泳いだ。</h3><p>甲斐優太の著書です。</p><a href="https://www.amazon.co.jp/dp/B0GP1TKQYM?tag=kaiyuutakun-22" target="_blank" rel="sponsored noopener">Amazonで見る</a></div></article>
+              <article class="azemichi-card"><a class="azemichi-card__cover" href="https://www.amazon.co.jp/dp/B07V2397JY?tag=kaiyuutakun-22" target="_blank" rel="sponsored noopener"><img src="https://m.media-amazon.com/images/I/41Pol4PwYQL._SL500_.jpg" alt="ケーキの切れない非行少年たちの表紙" loading="lazy"></a><div class="azemichi-card__body"><h3>ケーキの切れない非行少年たち</h3><p>読んで、かなり学びになった一冊です。</p><a href="https://www.amazon.co.jp/dp/B07V2397JY?tag=kaiyuutakun-22" target="_blank" rel="sponsored noopener">Amazonで見る</a></div></article>
+              <article class="azemichi-card"><a class="azemichi-card__cover" href="https://www.amazon.co.jp/dp/4801401279?tag=kaiyuutakun-22" target="_blank" rel="sponsored noopener"><img src="https://m.media-amazon.com/images/I/515yH37RpHL._SL500_.jpg" alt="自分とか、ないから。の表紙" loading="lazy"></a><div class="azemichi-card__body"><h3>自分とか、ないから。</h3><p>生涯お気に入りの一冊です。</p><a href="https://www.amazon.co.jp/dp/4801401279?tag=kaiyuutakun-22" target="_blank" rel="sponsored noopener">Amazonで見る</a></div></article>
+            </div>
+            <p class="azemichi-shelf__note">リンク先で購入されると、紹介料が入ることがあります。価格や在庫は販売ページでご確認ください。</p>
+          </section>
+          <nav class="article-nav-row" aria-label="次の記事とおすすめ">
+            <span class="mini-card mini-card--empty"><span class="mini-card__label">次の記事</span><span class="mini-card__title">準備中です</span></span>
+            <a class="mini-card" href="kai-yuta.html"><img src="../assets/articles/kai-yuta-terraces.jpg" alt="" loading="lazy"><span class="mini-card__label">あなたにおすすめ</span><span class="mini-card__title">甲斐優太：入院3年で見つけた「無駄」の使い道</span></a>
+            <a class="mini-card" href="kai-yuta.html"><img src="../assets/articles/kai-yuta-terraces.jpg" alt="" loading="lazy"><span class="mini-card__label">最新記事</span><span class="mini-card__title">甲斐優太：入院3年で見つけた「無駄」の使い道</span></a>
+          </nav>
+
         </div>
       </section>
     </article>
