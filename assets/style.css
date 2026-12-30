@@ -200,3 +200,14 @@ html,body{overflow-x:clip}
 .article-meta{flex-wrap:nowrap;gap:10px;font-size:.68rem;margin-bottom:6px}
 .article-card h3{font-size:1rem;line-height:1.6}
 @media (max-width:620px){.article-card{gap:12px;padding:14px 0}.article-thumb{flex-basis:34%;width:34%}.article-card h3{font-size:.92rem;line-height:1.55}.article-meta{font-size:.62rem;letter-spacing:.08em}}
+
+/* article card redesign */
+.article-grid{border-top:0}
+.article-card{background:linear-gradient(135deg,rgba(210,207,154,.09),rgba(154,126,59,.06));border:1px solid rgba(154,126,59,.45);border-radius:14px;padding:14px;gap:16px;align-items:stretch;transition:border-color .25s,background .25s}
+.article-card:hover{border-color:rgba(217,180,91,.85)}
+.article-thumb{flex-basis:34%;width:34%;border:0;border-radius:9px;align-self:stretch;min-height:96px}
+.article-card-text{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.article-meta{align-items:center}
+.article-meta .tag{border:1px solid rgba(154,126,59,.65);border-radius:999px;padding:1px 9px;color:#D9B45B}
+.article-card h3{color:#F2EBCB}
+@media (max-width:620px){.article-card{padding:12px;gap:12px;border-radius:12px}.article-thumb{flex-basis:36%;width:36%;min-height:84px}}
