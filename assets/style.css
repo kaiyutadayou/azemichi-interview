@@ -193,3 +193,10 @@ html,body{overflow-x:clip}
 .article-thumb{flex:0 0 38%;width:38%;aspect-ratio:16/9;margin:0}
 .article-card .article-meta{margin-top:2px}
 @media (max-width:620px){.article-card{gap:14px;padding:18px 0}.article-thumb{flex-basis:40%;width:40%}.article-card h3{font-size:.98rem;line-height:1.55}.article-card p{font-size:.85rem;line-height:1.7}}
+
+/* compact cards */
+.article-card{gap:16px;padding:16px 0;align-items:center}
+.article-thumb{flex-basis:32%;width:32%}
+.article-meta{flex-wrap:nowrap;gap:10px;font-size:.68rem;margin-bottom:6px}
+.article-card h3{font-size:1rem;line-height:1.6}
+@media (max-width:620px){.article-card{gap:12px;padding:14px 0}.article-thumb{flex-basis:34%;width:34%}.article-card h3{font-size:.92rem;line-height:1.55}.article-meta{font-size:.62rem;letter-spacing:.08em}}

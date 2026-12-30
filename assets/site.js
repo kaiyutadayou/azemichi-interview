@@ -26,7 +26,7 @@
           (article.date ? "<span>" + escapeHtml(formatDate(article.date)) + "</span>" : "") +
         "</div>" +
         "<h3>" + escapeHtml(article.title) + "</h3>" +
-        (article.summary ? "<p>" + escapeHtml(article.summary) + "</p>" : "") +
+        
         "</div></a>"
     );
   }
