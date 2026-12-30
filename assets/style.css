@@ -222,8 +222,8 @@ html,body{overflow-x:clip}
 /* article banner: image-led */
 .article-banner{position:relative;display:block;margin-top:56px;border:1px solid rgba(154,126,59,.55);border-radius:14px;overflow:hidden;text-decoration:none}
 .article-banner img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-.article-banner__shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(24,30,16,.88))}
-.article-banner__text{position:absolute;left:0;right:0;bottom:0;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.article-banner__shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,12,.92) 0%,rgba(10,18,12,.72) 38%,rgba(10,18,12,.28) 68%,transparent 100%)}
+.article-banner__text{position:absolute;left:0;right:38%;top:0;bottom:0;justify-content:center;padding:22px 24px;display:flex;flex-direction:column;gap:8px}
 .article-banner__label{align-self:flex-start;background:#9A7E3B;color:#1d2413;font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.18em;padding:3px 12px;border-radius:999px}
 .article-banner__title{color:#fff;font-size:clamp(1.05rem,2.6vw,1.45rem);font-weight:700;line-height:1.6}
 .article-banner__more{color:#D9B45B;font-family:var(--sans);font-size:.82rem;font-weight:700;letter-spacing:.14em}
