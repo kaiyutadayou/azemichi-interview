@@ -228,3 +228,8 @@ html,body{overflow-x:clip}
 .article-banner__title{color:#fff;font-size:clamp(1.05rem,2.6vw,1.45rem);font-weight:700;line-height:1.6}
 .article-banner__more{color:#D9B45B;font-family:var(--sans);font-size:.82rem;font-weight:700;letter-spacing:.14em}
 @media (max-width:620px){.article-banner__text{padding:16px}.article-banner__title{font-size:1rem}}
+
+/* avoid orphan single-character lines */
+body{letter-spacing:.02em}
+h1,h2,h3,.ask-list li,.prose li{text-wrap:balance;word-break:normal;line-break:strict}
+.lead,.lead-sub,.prose p{word-break:normal}
