@@ -233,3 +233,11 @@ html,body{overflow-x:clip}
 body{letter-spacing:.02em}
 h1,h2,h3,.ask-list li,.prose li{text-wrap:balance;word-break:normal;line-break:strict}
 .lead,.lead-sub,.prose p{word-break:normal}
+@media (max-width:620px){
+  .article-banner img{aspect-ratio:4/5}
+  .article-banner__text{right:0;padding:18px;justify-content:flex-end}
+  .article-banner__title{font-size:1.02rem;line-height:1.55}
+  .article-banner__shade{background:linear-gradient(0deg,rgba(10,18,12,.94) 0%,rgba(10,18,12,.55) 55%,transparent 100%)}
+  .hero{padding:56px 0 64px}
+  h1{font-size:1.85rem}
+}
