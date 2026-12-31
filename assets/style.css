@@ -246,3 +246,7 @@ h1,h2,h3,.ask-list li,.prose li{text-wrap:balance;word-break:normal;line-break:s
   .article-banner__title{font-size:.95rem;line-height:1.5}
   .article-banner__text{padding:14px;gap:6px}
 }
+@media (max-width:620px){
+  .article-banner img{aspect-ratio:16/10}
+  .article-banner__title{font-size:.92rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+}
