@@ -55,3 +55,5 @@
     });
   });
 })();
+
+document.querySelectorAll('.site-search').forEach(f=>{f.addEventListener('submit',e=>{e.preventDefault();const q=f.querySelector('input').value.trim().toLowerCase();document.querySelectorAll('.article-card').forEach(c=>{c.style.display=!q||c.textContent.toLowerCase().includes(q)?'':'none'});});});

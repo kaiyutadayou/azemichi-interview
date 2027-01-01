@@ -250,3 +250,5 @@ h1,h2,h3,.ask-list li,.prose li{text-wrap:balance;word-break:normal;line-break:s
   .article-banner img{aspect-ratio:16/10}
   .article-banner__title{font-size:.92rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }
+
+.site-search{display:flex;gap:8px;margin:18px 0}.site-search input{flex:1;padding:12px;border-radius:999px;border:1px solid #d9b45b;background:#fff;color:#123}.share-row{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}.share-row a{border:1px solid #d9b45b;border-radius:999px;padding:8px 14px}
