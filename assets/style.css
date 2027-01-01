@@ -257,3 +257,4 @@ h1,h2,h3,.ask-list li,.prose li{text-wrap:balance;word-break:normal;line-break:s
 .nav-wrap{flex-wrap:wrap}.site-search{margin-left:auto}.nav{flex-basis:100%}
 .article-date-row{margin-top:18px}.article-date-row .article-date{margin:0}
 @media(max-width:620px){.nav-wrap{flex-direction:row;align-items:center}.brand strong{font-size:.95rem}.site-search input{width:92px}}
+@media(max-width:620px){.nav-wrap{flex-wrap:wrap;gap:10px}.brand{gap:8px}.brand strong{font-size:.82rem;letter-spacing:.06em;white-space:nowrap}.brand small{font-size:.45rem;letter-spacing:.18em}.brand-mark{width:28px;height:28px}.site-search{margin-left:auto}.site-search input{width:74px;padding:6px 8px}.site-search button{padding:6px 8px}}
