@@ -57,3 +57,5 @@
 })();
 
 document.querySelectorAll('.site-search').forEach(f=>{f.addEventListener('submit',e=>{e.preventDefault();const q=f.querySelector('input').value.trim().toLowerCase();document.querySelectorAll('.article-card').forEach(c=>{c.style.display=!q||c.textContent.toLowerCase().includes(q)?'':'none'});});});
+
+const q=new URLSearchParams(location.search).get('q');if(q){document.querySelectorAll('.article-card').forEach(c=>{c.style.display=c.textContent.toLowerCase().includes(q.toLowerCase())?'':'none'});const i=document.querySelector('.site-search input');if(i)i.value=q;}
