@@ -21,7 +21,7 @@
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=20270102-search4">
+  <link rel="stylesheet" href="assets/style.css?v=20270102-search5">
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -30,7 +30,7 @@
       <a class="brand" href="index.html" aria-label="あぜ道インタビュー ホーム">
         <img class="brand-mark" src="assets/icon.png" alt="" width="34" height="34">
         <span><strong>あぜ道インタビュー</strong><small>AZEMICHI INTERVIEW</small></span>
-      </a><form class="site-search" role="search" action="interviews.html" method="get"><input type="search" name="q" placeholder="記事を検索" aria-label="記事を検索"><button type="submit">検索</button></form>
+      </a><button class="search-toggle" type="button" aria-label="検索を開く" onclick="this.nextElementSibling.classList.toggle('open');this.nextElementSibling.querySelector('input').focus()">⌕</button><form class="site-search" role="search" action="interviews.html" method="get"><input type="search" name="q" placeholder="記事を検索" aria-label="記事を検索"><button type="submit">検索</button></form>
       <nav class="nav" aria-label="主なページ">
         <a href="index.html">ホーム</a>
         <a href="interviews.html" aria-current="page">インタビュー</a>
@@ -91,6 +91,6 @@
     <div class="wrap"><p class="assoc-disclosure">Amazonのアソシエイトとして、あぜ道インタビューは適格販売により収入を得ています。</p></div>
   </footer>
   <script src="assets/interviews-data.js?v=20261230-compact"></script>
-  <script src="assets/site.js?v=20261230-compact"></script>
+  <script src="assets/site.js?v=20270102-search5"></script>
 </body>
 </html>
